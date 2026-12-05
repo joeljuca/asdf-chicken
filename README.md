@@ -53,4 +53,4 @@ Contributions of any kind welcome! See the [contributing guide](contributing.md)
 
 # License
 
-See [LICENSE](LICENSE) © [Joel Jucá](https://github.com/joeljuca/)
+[Apache 2.0](LICENSE) © [Joel Jucá](https://joeljuca.com)
